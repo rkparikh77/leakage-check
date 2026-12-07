@@ -8,7 +8,7 @@ Random train/test splits are the default almost everywhere, and they quietly lea
 
 ## Real example: brain MRI
 
-Tumor-type classification on 3,064 MRI slices from 233 patients (Cheng et al., 2015), with a deliberately simple 1-nearest-neighbour model ([`examples/mri_example.py`](examples/mri_example.py), 16 s on a laptop):
+Tumor-type classification on 3,064 MRI slices from 233 patients (Cheng et al., 2015), with a deliberately simple 1-nearest-neighbour model ([`examples/mri_example.py`](https://github.com/rkparikh77/leakage-check/blob/main/examples/mri_example.py), 16 s on a laptop):
 
 ```text
 >>> print(leakage_gap(nn_accuracy, X, y, groups=patient_id, repeats=5))

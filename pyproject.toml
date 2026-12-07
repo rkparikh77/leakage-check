@@ -1,0 +1,33 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "leakage-check"
+version = "0.1.0"
+description = "Find train/test data leakage (shared patients, users, drives, near-duplicates) and measure how much it inflates your ML evaluation."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Rahil Parikh" }]
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.22"]
+keywords = ["data leakage", "train test split", "group k-fold", "machine learning evaluation", "model validation", "medical imaging", "reproducibility", "mlops"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Science/Research",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+  "Topic :: Software Development :: Quality Assurance",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+leakage-check = "leakage_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/rkparikh77/leakage-check"
+Issues = "https://github.com/rkparikh77/leakage-check/issues"
